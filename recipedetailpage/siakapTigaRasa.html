@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RecipeU - Siakap Tiga Rasa</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/recipedetail.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">RecipeU</div>
+        
+        <nav class="navbar">
+            <ul class="nav-menu">
+                <li><a href="../../index.html">Home</a></li>
+                <li><a href="../recipe.html">Recipe</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+                <li><a href="../signup.html" style="color: #ff6b6b; font-weight: bold;">Sign Up</a></li>
+                <li><a href="../login.html">Login</a></li>
+            </ul>
+
+            <div class="theme-switch-wrapper" style="margin-left: 20px; display: flex; align-items: center;">
+                <label class="theme-switch" for="checkbox">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider round">
+                        <i class="fas fa-sun sun-icon"></i>
+                        <i class="fas fa-moon moon-icon"></i>
+                    </div>
+                </label>
+            </div>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </div>
+</header>
+<section class="container-recipe-detail">
+
+    <h1>Siakap Tiga Rasa</h1>
+    <p class="recipe-tagline">Rangup, Masam & Manis</p>
+    
+    <section class="recipe-image">
+            <img src="../image/recipe/SiakapTigaRasa.jpg" alt="Siakap Tiga Rasa">
+    </section>
+
+    <section class="recipe-section">
+        <h2>Bahan-bahan</h2>
+        <ul>
+            <li><strong>Ikan:</strong> 1 ekor Siakap, tepung jagung, garam, serbuk kunyit.</li>
+            <li><strong>Bahan Tumis:</strong> 3 ulas bawang putih (cincang), 1 inci halia (hiris halus), 1 batang serai (ketuk).</li>
+            <li><strong>Sos:</strong> 3 sudu besar sos cili, 2 sudu besar sos tomato, 1 sudu besar sos tiram, 1 sudu sos ikan, sedikit air.</li>
+            <li><strong>Hiasan/Sayur:</strong> Nenas (potong dadu), timun (dadu), tomato (dadu), bawang holland (potong bulat), cili padi.</li>
+            <li>Garam dan gula secukup rasa.</li>
+        </ul>
+    </section>
+
+    <section class="recipe-section">
+        <h2>Instructions</h2>
+        <ol>
+            <li><strong>Goreng Ikan:</strong> Lumur ikan dengan garam dan kunyit. Bedakkan dengan tepung jagung (supaya rangup dan tak meletup). Goreng 'deep fry' dalam minyak panas sehingga garing. Angkat dan letak di pinggan hidang.</li>
+            <li><strong>Tumis:</strong> Keluarkan minyak (tinggalkan sedikit). Tumis bawang putih, halia dan serai sehingga wangi.</li>
+            <li><strong>Masak Kuah:</strong> Masukkan sos cili, sos tomato, sos tiram dan sedikit air. Masak hingga mendidih dan pekat sedikit.</li>
+            <li><strong>Masukkan Sayur:</strong> Masukkan nenas, timun, tomato, bawang holland dan cili padi. Kacau sekejap sahaja (jangan sampai sayur lembik).</li>
+            <li><strong>Perasakan:</strong> Masukkan sedikit gula dan garam jika perlu (sos tiram dah masin).</li>
+            <li><strong>Curah:</strong> Curahkan kuah panas-panas ke atas ikan siakap yang telah digoreng tadi. Sedia dihidang.</li>
+        </ol>
+    </section>
+</section>
+
+<script>
+    window.addEventListener("load", () => {
+        document.body.classList.add("loaded");
+    });
+    
+    document.querySelectorAll('a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            if (this.hostname === window.location.hostname && !this.getAttribute('href').startsWith('#')) {
+                e.preventDefault();
+                const target = this.href;
+                document.body.classList.remove('loaded');
+                setTimeout(() => {
+                    window.location.href = target;
+                }, 600);
+            }
+        });
+    });
+</script>
+<script src="../../javascript/auth.js"></script>
+</body>
+</html>

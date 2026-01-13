@@ -1,0 +1,156 @@
+/* ================= HERO SECTION ================= */
+.hero{
+    width: 100%;
+    height: 400px;
+    background-image: url(../image/home/backgroundimage.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding: 0 20px;
+}
+
+.hero h2{
+    font-size: clamp(28px, 5vw, 36px);
+    margin-bottom: 10px;
+}
+
+.hero p{
+    font-size: clamp(16px, 3vw, 20px);
+    margin-bottom: 10px;
+}
+
+.recipes{
+    padding: 50px 0;
+}
+
+.recipes h1{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: var(--primary-red);
+}
+
+.recipe-section{
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.recipe-card{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.recipe-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.recipe-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.recipe-card h2{
+    font-size: 22px;
+    padding: 20px 20px 5px 20px;
+    color: var(--text-dark);
+}
+
+.recipe-card p{
+    font-size: 16px;
+    padding: 0 20px 20px 20px;
+    color: #555;
+    flex-grow: 1;
+}
+
+.recipe-card a{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: var(--primary-red);
+    color: #fff;
+    padding: 15px 0;
+    margin-top: auto;
+}
+
+.recipe-card a:hover{
+    background-color: var(--primary-red-dark);
+}
+
+.home-content-container{
+    background-color: var(--primary-red-dark);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 0;
+}
+
+.home-title {
+    color: #fff;
+    margin-bottom: 30px;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.home-content{
+    background-color: var(--cream);
+    border-radius: 10px;
+    max-width: 1000px;
+    padding: 60px;
+    width: 85%;
+    display: flex;          
+    align-items: center;   
+    gap: 40px;  
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.home-content img{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* --- FOOTER CSS ADDED HERE --- */
+footer {
+    background-color: var(--primary-red-dark); /* Match the top bar */
+    color: #fff;                               /* White text */
+    text-align: center;                        /* Center the words */
+    padding: 20px 0;                           /* Space inside the box */
+    width: 100%;
+}
+
+footer p {
+    font-size: 16px;
+    margin: 0;
+}

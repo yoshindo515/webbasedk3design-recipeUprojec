@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="../">
+        <link rel="stylesheet" href="../">
+        <title>RecipeU - hehe</title>
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <h1 class="logo">RecipeU</h1>   
+                <nav class="navbar">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/recipe.html">Recipe</a></li>
+                        <li><a href="pages/about.html">About</a></li>
+                        <li><a href="pages/contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        
+
+        <script>
+            // enter animation
+            window.addEventListener('load', () => {
+                setTimeout(() => {
+                    document.body.classList.add('loaded');
+                }, 50);
+            });
+
+            // exit animation
+            document.querySelectorAll('a').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    if (this.hostname === window.location.hostname && this.getAttribute('href').indexOf('#') === -1) {
+                        e.preventDefault(); 
+                        const target = this.href; 
+                        document.body.classList.remove('loaded');
+
+                        setTimeout(() => {
+                            window.location.href = target;
+                        }, 600); 
+                    }
+                });
+            });
+        </script>
+
+    </body>
+</html>

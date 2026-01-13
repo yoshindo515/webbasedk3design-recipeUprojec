@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecipeU - Creamy Buttermilk Chicken</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/recipedetail.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">RecipeU</div>
+        
+        <nav class="navbar">
+            <ul class="nav-menu">
+                <li><a href="../../index.html">Home</a></li>
+                <li><a href="../recipe.html">Recipe</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+                <li><a href="../signup.html" style="color: #ff6b6b; font-weight: bold;">Sign Up</a></li>
+                <li><a href="../login.html">Login</a></li>
+            </ul>
+
+            <div class="theme-switch-wrapper" style="margin-left: 20px; display: flex; align-items: center;">
+                <label class="theme-switch" for="checkbox">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider round">
+                        <i class="fas fa-sun sun-icon"></i>
+                        <i class="fas fa-moon moon-icon"></i>
+                    </div>
+                </label>
+            </div>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </div>
+</header>
+
+
+<section class="container-recipe-detail">
+
+    <h1>Creamy Buttermilk Chicken</h1>
+    <p class="recipe-tagline">Creamy, Spicy & Delicious</p>
+    
+    <section class="recipe-image">
+            <img src="../image/recipe/AyamButtermilk.jpg" alt="Ayam Buttermilk">
+    </section>
+
+    <section class="recipe-section">
+        <h2>Bahan-bahan</h2>
+        <ul>
+            <li><strong>Ayam:</strong> 2 keping dada ayam (dipotong dadu), 2 sudu besar tepung jagung, 1 sudu besar tepung gandum, 1 biji telur, garam & lada sulah, serbuk kari daging.</li>
+            <li><strong>Kuah Buttermilk:</strong> 3 sudu besar mentega (butter)</li>
+            <li>3 ulas bawang putih (dicincang halus)</li>
+            <li>1/2 biji bawang holland (potong dadu)</li>
+            <li>2 tangkai daun kari</li>
+            <li>5-6 biji cili padi (potong kecil)</li>
+            <li>1 tin susu cair (evaporated milk)</li>
+            <li>Kepingan keju (cheese slice) - pilihan untuk lebih pekat</li>
+            <li>Garam dan gula secukup rasa</li>
+        </ul>
+    </section>
+
+    <section class="recipe-section">
+        <h2>Instructions</h2>
+        <ol>
+            <li><strong>Goreng Ayam:</strong> Gaul ayam dengan garam, serbuk kari, telur dan tepung. Goreng dalam minyak panas sehingga keemasan dan rangup. Angkat dan toskan.</li>
+            <li><strong>Tumis:</strong> Dalam kuali bersih, cairkan mentega. Tumis bawang putih, bawang holland, daun kari dan cili padi sehingga naik bau wangi.</li>
+            <li><strong>Buat Kuah:</strong> Masukkan susu cair. Kacau perlahan dengan api sederhana. Biarkan mendidih sedikit.</li>
+            <li>Masukkan kepingan keju (jika guna) untuk memekatkan kuah. Perasakan dengan garam dan gula (kuah buttermilk selalunya ada rasa manis sedikit).</li>
+            <li><strong>Gaul:</strong> Apabila kuah sudah pekat mengikut citarasa, masukkan ayam goreng tadi. Gaul rata supaya ayam disaluti kuah.</li>
+            <li>Tutup api dengan segera (jangan masak ayam terlalu lama dalam kuah supaya kekal rangup). Hidangkan bersama nasi panas.</li>
+        </ol>
+    </section>
+</section>
+
+<script>
+    // Page Load Animation
+    window.addEventListener("load", () => {
+        document.body.classList.add("loaded");
+    });
+
+    // Hamburger Menu Logic
+    const hamburger = document.querySelector(".hamburger");
+    const navMenu = document.querySelector(".nav-menu");
+
+    if (hamburger) {
+        hamburger.addEventListener("click", () => {
+            hamburger.classList.toggle("active");
+            navMenu.classList.toggle("active");
+        });
+    }
+
+    // Smooth Page Transition Link Logic
+    document.querySelectorAll('a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            // Check if link is local and not an anchor link (starts with #)
+            if (this.hostname === window.location.hostname && !this.getAttribute('href').startsWith('#')) {
+                e.preventDefault();
+                const target = this.href;
+                document.body.classList.remove('loaded');
+                setTimeout(() => {
+                    window.location.href = target;
+                }, 600);
+            }
+        });
+    });
+</script>
+<script src="../../javascript/auth.js"></script>
+</body>
+</html>

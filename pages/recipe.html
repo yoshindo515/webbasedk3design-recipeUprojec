@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>RecipeU - Browse Recipes</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="../css/main.css">
+        <link rel="stylesheet" href="../css/recipe.css">
+        <link rel="stylesheet" href="../css/about.css">
+        <link rel="stylesheet" href="../css/contact.css">
+        <link rel="stylesheet" href="../css/auth.css">
+    </head>
+
+    <body>
+
+        <header>
+            <div class="container">
+                <div class="logo">RecipeU</div>
+                
+                <nav class="navbar">
+                    <ul class="nav-menu">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="recipe.html">Recipe</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="signup.html" style="color: #ff6b6b; font-weight: bold;">Sign Up</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                    
+                    <div class="theme-switch-wrapper" style="margin-left: 20px; display: flex; align-items: center;">
+                    <label class="theme-switch" for="checkbox">
+                        <input type="checkbox" id="checkbox" />
+                        <div class="slider round">
+                            <i class="fas fa-sun sun-icon"></i>
+                            <i class="fas fa-moon moon-icon"></i>
+                        </div>
+                    </label>
+                </div>
+                
+                    <div class="hamburger">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <script>
+            const hamburger = document.querySelector(".hamburger");
+            const navMenu = document.querySelector(".nav-menu");
+
+            hamburger.addEventListener("click", () => {
+                hamburger.classList.toggle("active");
+                navMenu.classList.toggle("active");
+            });
+        </script>
+
+        <section class="gallery-hero">    
+            <a href="#breakfast-section" class="gallery-panel" style="background-image: url('../image/recipe/breakfast.jpg')">
+                <div class="panel-text">
+                    <h3>Delightful Breakfast</h3>
+                    <p>Stone baked perfection</p>
+                </div>
+            </a>
+
+            <a href="#lunch-section" class="gallery-panel" style="background-image: url('../image/recipe/lunch.jpg');">
+                <div class="panel-text">
+                    <h3>Satifying Break</h3>
+                    <p>Start your day light</p>
+                </div>
+            </a>
+
+            <a href="#dinner-section" class="gallery-panel" style="background-image: url('../image/recipe/dinner.jpg')">
+                <div class="panel-text">
+                    <h3>Dinner</h3>
+                    <p>Indulge yourself</p>
+                </div>
+            </a>
+
+            <a href="#dessert-section" class="gallery-panel" style="background-image: url('../image/recipe/dessert.jpg')">
+                <div class="panel-text">
+                    <h3>Sweet Desserts</h3>
+                    <p>Spices from the </p>
+                </div>
+            </a>
+
+            <a href="#beverages-section" class="gallery-panel" style="background-image: url('../image/recipe/beverage.jpg')">
+                <div class="panel-text">
+                    <h3>Fresh Drinks</h3>
+                    <p>The perfect closing</p>
+                </div>
+            </a>
+        </section>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Cari resepi yang anda mahuu</h2>
+                <p>Apa yang bermain difkiran anda?</p>
+                <form class="search-box" id="searchForm">
+                    <input type="text" id="searchInput" placeholder="Cari makanan kesukaan anda..">
+                    <button type="submit">Search</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="recipes" id="breakfast-section">
+            <h1>Sarapan pagi</h1>
+            <div class="recipe-section">
+                <div class="recipe-card">
+                    <img src="../image/recipe/LempengNyior.jpg" alt="LempengNyior">
+                    <h2>Lempeng Kelapa dan Kari Ikan Kembung Utara</h2>
+                    <p>Lempeng mengandungi kelapa dan kari untuk dicicah umm sedap</p>
+                    <a href="../recipedetailpage/lempengNyior.html" class="view-btn">View Recipe</a>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="../image/recipe/MeeGoreng.webp" alt="dish image">
+                    <h2>Mee Goreng</h2>
+                    <p>Mee goreng kesukaan ramai dengan aroma yang menyenangkan.</p>
+                    <a href="../recipedetailpage/meeGoreng.html" class="view-btn">View Recipe</a>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="../image/recipe/rotiCanai.jpeg" alt="dish image">
+                    <h2>Roti Canai</h2>
+                    <p>Roti canai kosong satuu!</p>
+                    <a href="../recipedetailpage/rotiCanai.html" class="view-btn">View Recipe</a>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="../image/recipe/nasiLemak.jpeg" alt="dish image">
+                    <h2>Nasi Lemak</h2>
+                    <p>Takkanlah anda tidak tahu nasi kebangsaan Malaysia</p>
+                    <a href="../recipedetailpage/nasiLemak.html" class="view-btn">View Recipe</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="recipes" id="lunch-section">
+            <h1>Makan Tengahhari</h1>
+            <div class="recipe-section">
+               <div class="recipe-card">
+                    <img src="../image/recipe/NasiAyam.jpg" alt="Nasi Ayam">
+                    <h2>Nasi Ayam Hainan</h2>
+                    <p>Nasi ayam roasted dengan sup panas dan sambal padu. Paling jimat dan kenyang.</p>
+                    <a href="../recipedetailpage/nasiAyam.html" class="view-btn">View Recipe</a>
+               </div>
+
+                <div class="recipe-card">
+                    <img src="../image/recipe/NasiGorengKp.jpg" alt="Nasi Goreng Kampung">
+                    <h2>Nasi Goreng Kampung</h2>
+                    <p>Nasi goreng pedas dengan ikan bilis rangup dan kangkung. Rasa asli kampung.</p>
+                    <a href="../recipedetailpage/nasiGorengKp.html" class="view-btn">View Recipe</a>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="../image/recipe/AyamButtermilk.jpg" alt="Ayam Buttermilk">
+                    <h2>Creamy Buttermilk Chicken</h2>
+                    <p>Ayam goreng rangup disalut kuah buttermilk lemak berkrim dengan aroma daun kari dan cili padi.</p>
+                    <a href="../recipedetailpage/ayamButtermilk.html" class="view-btn">View Recipe</a>
+                 </div>
+
+                <div class="recipe-card">
+                    <img src="../image/recipe/IkanKeli.jpg" alt="Ikan Keli">
+                    <h2>Ikan Keli Goreng Berlada</h2>
+                    <p>Ikan keli digoreng garing dan disalut sambal berlada yang pedas, masam, dan memikat selera.</p>
+                    <a href="../recipedetailpage/ikanKeli.html" class="view-btn">View Recipe</a>
+                 </div>
+            </div>
+        </section>
+
+        <section class="recipes" id="dinner-section">
+            <h1>Makan Malam</h1>
+            <div class="recipe-section">
+                 <div class="recipe-card">
+                    <img src="../image/recipe/TomyamCampur.jpg" alt="Tomyam Campur">
+                    <h2>Tomyam Campur Ala Thai</h2>
+                    <p>Sup masam pedas dengan ayam, udang dan sotong. Hirup kuah panas-panas memang syahdu.</p>
+                    <a href="../recipedetailpage/tomyamCampur.html" class="view-btn">View Recipe</a>
+                </div>
+
+                 <div class="recipe-card">
+                     <img src="../image/recipe/IkanBakar.jpg" alt="Ikan Bakar Air Asam">
+                     <h2>Ikan Bakar Air Asam</h2>
+                     <p>Ikan pari atau kembung dibakar rangup, dicicah bersama air asam kerisik yang masam manis pedas.</p>
+                    <a href="../recipedetailpage/ikanBakar.html" class="view-btn">View Recipe</a>
+                 </div>
+
+                <div class="recipe-card">
+                     <img src="../image/recipe/SiakapTigaRasa.jpg" alt="Siakap Tiga Rasa">
+                     <h2>Siakap Tiga Rasa</h2>
+                     <p>Ikan siakap goreng rangup dicurah kuah sos cili, nenas dan timun. Rasa masam, manis, pedas.</p>
+                    <a href="../recipedetailpage/siakapTigaRasa.html" class="view-btn">View Recipe</a>
+                </div>
+
+                <div class="recipe-card">
+                   <img src="../image/recipe/GulaiTelurItik.jpg" alt="Gulai Telur Itik">
+                   <h2>Gulai Lemak Telur Itik</h2>
+                   <p>Masak lemak cili api Negeri Sembilan yang pekat dan pedas menyengat, dimasak bersama belimbing buluh.</p>
+                   <a href="../recipedetailpage/gulaiTelurItik.html" class="view-btn">View Recipe</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="recipes" id="dessert-section">
+            <h1>Pemanis Mulut</h1>
+            <div class="recipe-section">
+                <div class="recipe-card">
+                    <img src="../image/recipe/KekBatik.jpg" alt="Kek Batik Indulgence">
+                    <h2>Kek Batik Indulgence</h2>
+                    <p>Kek biskut marie rangup disalut coklat ganache mewah. Tak perlu bakar, sedap dimakan sejuk.</p>
+                    <a href="../recipedetailpage/kekBatik.html" class="view-btn">View Recipe</a>
+                 </div>
+
+                <div class="recipe-card">
+                     <img src="../image/recipe/SaguGulaMelaka.jpg" alt="Sagu Gula Melaka">
+                     <h2>Sagu Gula Melaka</h2>
+                     <p>Butiran sagu jernih dan kenyal, dihidang bersama santan pekat masin dan sirap gula melaka.</p>
+                     <a href="../recipedetailpage/saguGulaMelaka.html" class="view-btn">View Recipe</a>
+                 </div>
+
+                <div class="recipe-card">
+                     <img src="../image/recipe/PudingKaramel.jpg" alt="Puding Karamel">
+                     <h2>Puding Karamel Klasik</h2>
+                     <p>Puding telur yang lembut, licin dan 'bergoyang' dengan limpahan sos gula hangus.</p>
+                     <a href="../recipedetailpage/pudingKaramel.html" class="view-btn">View Recipe</a>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="../image/recipe/PengatUbi.jpg" alt="Pengat Ubi">
+                    <h2>Pengat Ubi Kayu</h2>
+                    <p>Ubi kayu empuk dimasak dalam kuah santan pekat dan gula melaka. Rasa lemak manis tradisional.</p>
+                    <a href="../recipedetailpage/pengatUbi.html" class="view-btn">View Recipe</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="recipes" id="beverages-section">
+            <h1>Minuman</h1>
+            <div class="recipe-section">
+                <div class="recipe-card">
+                     <img src="../image/recipe/tehTarik.webp" alt="Teh Tarik">
+                     <h2>Teh Tarik</h2>
+                      <p>Teh manis Malaysia yang berbuih, disediakan dengan cara 'menarik' teh untuk menghasilkan buih yang pekat.</p>
+                    <a href="../recipedetailpage/tehTarik.html" class="view-btn">View Recipe</a>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="../image/recipe/miloAis.webp" alt="Milo Ais">
+                    <h2>Milo Ais</h2>
+                    <p>Minuman coklat malt manis yang disajikan dengan ais, sesuai untuk sarapan atau minuman petang.</p>
+                    <a href="../recipedetailpage/miloAis.html" class="view-btn">View Recipe</a>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="../image/recipe/sirapBandung.jpeg" alt="Sirap Bandung">
+                    <h2>Sirap Bandung</h2>
+                    <p>Minuman berperisa ros yang manis dan menyegarkan, sesuai dinikmati pada waktu siang.</p>
+                    <a href="../recipedetailpage/sirapBandung.html" class="view-btn">View Recipe</a>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="../image/recipe/tehHalia.jpeg" alt="Teh Halia">
+                    <h2>Teh Halia</h2>
+                    <p>Teh hangat yang menenangkan dengan rasa halia segar, sesuai untuk dinikmati pada waktu malam.</p>
+                    <a href="../recipedetailpage/tehHalia.html" class="view-btn">View Recipe</a>
+                </div>
+            </div>
+         </section>
+
+        <footer class="site-footer">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>🍳 RecipeU</h3>
+                    <p>RecipeU is a student-friendly cooking platform that helps users discover simple, affordable, and practical recipes for everyday cooking.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="recipe.html">Recipe</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-envelope"></i> hello@recipeu.com</p>
+                    <p><i class="fas fa-globe"></i> www.recipeu.com</p>
+                    <p><i class="fas fa-location-dot"></i> Malaysia</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <p>Stay connected with us on social media.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/recipeu" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/recipeu" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.twitter.com/recipeu" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>RecipeU | &copy; 2025 RecipeU. Hak cipta terpelihara.</p>
+            </div>
+        </footer>
+
+        <script>
+            window.addEventListener('load', () => {
+                setTimeout(() => {
+                    document.body.classList.add('loaded');
+                }, 50);
+            });
+
+            // exit animation
+            document.querySelectorAll('a').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    if (this.hostname === window.location.hostname && this.getAttribute('href').indexOf('#') === -1) {
+                        
+                        e.preventDefault(); 
+                        const target = this.href; 
+                        document.body.classList.remove('loaded');
+
+                        setTimeout(() => {
+                            window.location.href = target;
+                        }, 600); 
+                    }
+                });
+            });
+
+            //search function
+            const searchForm = document.getElementById("searchForm");
+            const searchInput = document.getElementById("searchInput");
+            const recipeCards = document.querySelectorAll(".recipe-card");
+
+            searchForm.addEventListener("submit", function (e) {
+                e.preventDefault();
+            });
+
+            searchInput.addEventListener("input", function () {
+                const searchValue = this.value.toLowerCase();
+                recipeCards.forEach(card => {
+                    const recipeName = card.querySelector("h2").textContent.toLowerCase();
+                    if (recipeName.includes(searchValue)) {
+                        card.classList.remove("hidden");
+                        card.style.display = "flex"; // Ensure it shows
+                    } else {
+                        card.classList.add("hidden");
+                        card.style.display = "none"; // Ensure it hides
+                    }
+                });
+            });
+        </script>
+         <script src="../javascript/auth.js"></script>
+    </body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RecipeU - Ikan Keli Goreng Berlada</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/recipedetail.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">RecipeU</div>
+        
+        <nav class="navbar">
+            <ul class="nav-menu">
+                <li><a href="../../index.html">Home</a></li>
+                <li><a href="../recipe.html">Recipe</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+                <li><a href="../signup.html" style="color: #ff6b6b; font-weight: bold;">Sign Up</a></li>
+                <li><a href="../login.html">Login</a></li>
+            </ul>
+
+            <div class="theme-switch-wrapper" style="margin-left: 20px; display: flex; align-items: center;">
+                <label class="theme-switch" for="checkbox">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider round">
+                        <i class="fas fa-sun sun-icon"></i>
+                        <i class="fas fa-moon moon-icon"></i>
+                    </div>
+                </label>
+            </div>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<section class="container-recipe-detail">
+
+    <h1>Ikan Keli Goreng Berlada</h1>
+    <p class="recipe-tagline">Pedas & Memikat Selera</p>
+    
+    <section class="recipe-image">
+            <img src="../image/recipe/IkanKeli.jpg" alt="Ikan Keli Berlada">
+    </section>
+
+    <section class="recipe-section">
+        <h2>Bahan-bahan</h2>
+        <ul>
+            <li><strong>Ikan:</strong> 4 ekor ikan keli (dicuci bersih dengan limau/tepung gandum), serbuk kunyit, garam.</li>
+            <li><strong>Bahan Kisar/Tumbuk Kasar:</strong> 2 biji bawang besar, 4 ulas bawang putih, 5 biji cili merah besar, 10 biji cili padi (ikut kepedasan).</li>
+            <li><strong>Bahan Lain:</strong> 1 keping asam keping, garam, gula, perasa, minyak masak.</li>
+            <li>Sedikit hiasan daun bawang atau limau kasturi.</li>
+        </ul>
+    </section>
+
+    <section class="recipe-section">
+        <h2>Instructions</h2>
+        <ol>
+            <li><strong>Goreng Ikan:</strong> Lumur ikan keli dengan garam dan kunyit. Goreng dalam minyak panas (pastikan minyak betul-betul panas untuk elak ikan meletup atau hancur) sehingga garing. Angkat dan ketepikan.</li>
+            <li><strong>Tumis Sambal:</strong> Keluarkan sedikit minyak (tinggalkan secukupnya untuk menumis). Tumis bahan kisar/tumbuk kasar tadi sehingga pecah minyak dan garing. Pastikan cili masak sempurna untuk elak sakit perut.</li>
+            <li>Masukkan asam keping. Perasakan dengan garam, gula dan serbuk perasa. Sambal ini sedap jika ada rasa pedas-pedas manis.</li>
+            <li>Masak sehingga sambal menjadi pekat dan warnanya menjadi merah tua cantik.</li>
+            <li><strong>Hidang:</strong> Tutup api. Anda boleh masukkan ikan keli ke dalam kuali dan gaul rata, ATAU tuangkan sahaja sambal berlada tersebut ke atas ikan keli yang telah disusun di dalam pinggan.</li>
+            <li>Perah sedikit jus limau kasturi sebelum makan untuk rasa lebih 'kick'.</li>
+        </ol>
+    </section>
+</section>
+
+<script>
+    window.addEventListener("load", () => {
+        document.body.classList.add("loaded");
+    });
+    // (Script animasi yang sama...)
+    document.querySelectorAll('a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            if (this.hostname === window.location.hostname && !this.getAttribute('href').startsWith('#')) {
+                e.preventDefault();
+                const target = this.href;
+                document.body.classList.remove('loaded');
+                setTimeout(() => {
+                    window.location.href = target;
+                }, 600);
+            }
+        });
+    });
+</script>
+<script src="../../javascript/auth.js"></script>
+</body>
+</html>
